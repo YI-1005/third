@@ -1,0 +1,24 @@
+project:
+  type: website
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+website:
+  title: "魏伊洁的个人主页"
+  navbar:
+    left:
+      - text: 首页
+        href: index.html
+      - text: 关于我
+        href: about.html
+
+author: "魏伊洁"
+date: "`r Sys.Date()`"
+format:
+  html:
+    theme: cosmo  # 可选：设置主题
+    toc: true     # 可选：显示目录
